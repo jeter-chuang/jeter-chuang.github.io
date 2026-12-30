@@ -263,8 +263,8 @@ const IMG = {
    4. SYSTEMS 的 shots：每張圖是 { src, w, h, alt, cap }，src 可用 IMG 裡的圖，
       或檔案路徑，例如 'images/system-01.gif'
    ===================================================================== */
-const DEMO = 'https://jeterchaung.github.io/ai-manager-demo/demo.html';
-const LINKS = { GitHub: 'https://github.com/JeterChaung', LinkedIn: 'https://www.linkedin.com/in/jeter-chuang/', Email: 'jeterckc@gmail.com' };   // Email 直接填信箱即可
+const DEMO = 'https://jeter-chuang.github.io/ai-manager-demo/demo.html';
+const LINKS = { GitHub: 'https://github.com/jeter-chuang', LinkedIn: 'https://www.linkedin.com/in/jeter-chuang/', Email: 'jeterckc@gmail.com' };   // Email 直接填信箱即可
 
 const SYSTEMS = [
   {
@@ -278,7 +278,7 @@ const SYSTEMS = [
       { src: IMG.trend, w: 1500, h: 869, alt: '儀表板的趨勢圖：兩個品牌、兩種容量的每月加權均價與折數', cap: '每月加權均價與折數，逐日計算後再平均。不同容量分開畫，避免價格混在一起。' },
       { src: IMG.heat, w: 1500, h: 793, alt: '儀表板的通路與品牌折數對照表，顏色越深折扣越深', cap: '通路與品牌交叉比較平均折數，一眼看出誰在哪個通路折最深。' },
     ],
-    demo: { url: 'https://jeterchaung.github.io/rtd-promo-dashboard/', label: 'Live Demo 操作儀表板', note: '品牌、產品、通路與價格全部是程式產生的模擬資料。', code: 'https://github.com/JeterChaung/rtd-promo-dashboard' },
+    demo: { url: 'https://jeter-chuang.github.io/rtd-promo-dashboard/', label: 'Live Demo 操作儀表板', note: '品牌、產品、通路與價格全部是程式產生的模擬資料。', code: 'https://github.com/jeter-chuang/rtd-promo-dashboard' },
     shotNote: '公開 Demo 的畫面，品牌、通路與價格全部是程式隨機產生的模擬資料，圖片已轉為灰階。',
     tldr: '通路 DM 的版面每期都不同，價格與檔期很難直接比較。這條管線每週一自動下載 8 家通路的 DM，由 Claude 依書面規則抓成固定 20 欄，再經過清洗與標準化，送進互動式的 RTD 競品定價與促銷儀表板。同一套流程也把近 20 家經銷商、各自不同格式的 Depletion 報表對照成同一份資料。',
     flow: [
